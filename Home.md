@@ -1,5 +1,3 @@
-Welcome to the mongodb-replicaset-docker wiki!
-
 # MongoDB Replica Set Wiki
 
 Welcome to the MongoDB Replica Set Docker wiki.
